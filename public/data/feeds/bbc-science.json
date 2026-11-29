@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T20:38:34.026Z",
+  "updatedAt": "2026-11-29T01:44:26.978Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
     "link": "https://www.bbc.co.uk/news/science_and_environment"
   },
   "articles": [
+    {
+      "id": "feed-i9mb3m",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o",
+      "source": "BBC News",
+      "publishedAt": "2026-11-28T21:24:22.000Z",
+      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers."
+    },
     {
       "id": "feed-hqy98z",
       "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-11-27T05:15:26.000Z",
       "summary": "Almost one million customers in the US had no power on Thursday evening as storms descended on both US coasts, bringing wind gusts, heavy rain and flooding."
-    },
-    {
-      "id": "feed-1p2bk02",
-      "title": "Watch: Truck hangs in the balance after losing control in wet conditions",
-      "link": "https://www.bbc.co.uk/news/videos/cq9vwdjp7kw3o",
-      "source": "BBC News",
-      "publishedAt": "2026-11-27T04:43:49.000Z",
-      "summary": "A semi-truck carrying mail was left straddling an off-ramp and an overpass in Toledo, Ohio on Thanksgiving Day during severe weather in the US."
     }
   ]
 }
