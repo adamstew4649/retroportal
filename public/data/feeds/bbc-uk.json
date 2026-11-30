@@ -1,12 +1,84 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T00:32:49.769Z",
+  "updatedAt": "2026-11-30T09:11:59.751Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
     "link": "https://www.bbc.co.uk/news/uk"
   },
   "articles": [
+    {
+      "id": "feed-10cifp",
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
+      "source": "BBC News",
+      "publishedAt": "2026-11-30T09:07:25.000Z",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
+    },
+    {
+      "id": "feed-13ub5ab",
+      "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
+      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo",
+      "source": "BBC News",
+      "publishedAt": "2026-11-30T09:03:40.000Z",
+      "summary": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\"."
+    },
+    {
+      "id": "feed-154q2s2",
+      "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+      "link": "https://www.bbc.co.uk/news/articles/cke893p1zz86o",
+      "source": "BBC News",
+      "publishedAt": "2026-11-30T08:13:33.000Z",
+      "summary": "The party argues smart glasses should only be sold to blind or partially sighted people."
+    },
+    {
+      "id": "feed-hdz917",
+      "title": "Reform UK council leader voted out by own party",
+      "link": "https://www.bbc.co.uk/news/articles/c6y97n9ypqzzo",
+      "source": "BBC News",
+      "publishedAt": "2026-11-30T07:49:47.000Z",
+      "summary": "The vote comes two days after Norfolk County Council suspended its £215,000-a-year chief executive."
+    },
+    {
+      "id": "feed-j2j8mq",
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o",
+      "source": "BBC News",
+      "publishedAt": "2026-11-30T06:07:45.000Z",
+      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say."
+    },
+    {
+      "id": "feed-exgglf",
+      "title": "Whistleblowers: Scandal-hit maternity units are 'still unsafe'",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo",
+      "source": "BBC News",
+      "publishedAt": "2026-11-30T06:02:51.000Z",
+      "summary": "One describes seeing unborn babies dying while their mothers waited for care at the hospitals in Leeds."
+    },
+    {
+      "id": "feed-186akeg",
+      "title": "The Papers: 'Disgraced and Deluded' and 'Five-year-olds will learn to spot AI bias'",
+      "link": "https://www.bbc.co.uk/news/articles/ck0531z2e781o",
+      "source": "BBC News",
+      "publishedAt": "2026-11-30T01:55:18.000Z",
+      "summary": "A Channel 4 documentary about disgraced ex-BBC presenter Huw Edwards and a curriculum overhaul lead Monday's front pages."
+    },
+    {
+      "id": "feed-1kxbec8",
+      "title": "Samaritans boss rejects calls to halt closures despite row with volunteers",
+      "link": "https://www.bbc.co.uk/news/articles/cm93rdv2237vo",
+      "source": "BBC News",
+      "publishedAt": "2026-11-30T00:10:58.000Z",
+      "summary": "The suicide prevention charity is set to close more than half of its 200 branches in the UK and Ireland."
+    },
+    {
+      "id": "feed-neyop3",
+      "title": "Cancer-finding blood tests for patients with baffling disease",
+      "link": "https://www.bbc.co.uk/news/articles/ck62pw71237wo",
+      "source": "BBC News",
+      "publishedAt": "2026-11-30T00:10:40.000Z",
+      "summary": "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began."
+    },
     {
       "id": "feed-1ki6aiw",
       "title": "DWP deploys extra staff with services still offline after cyber attack",
@@ -16,36 +88,12 @@
       "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack."
     },
     {
-      "id": "feed-hdz917",
-      "title": "Reform UK council leader voted out by own party",
-      "link": "https://www.bbc.co.uk/news/articles/c6y97n9ypqzzo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-29T21:11:11.000Z",
-      "summary": "The vote comes two days after Norfolk County Council suspended its £215,000-a-year chief executive."
-    },
-    {
-      "id": "feed-j2j8mq",
-      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o",
-      "source": "BBC News",
-      "publishedAt": "2026-11-29T20:59:29.000Z",
-      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say."
-    },
-    {
       "id": "feed-2qu1uz",
       "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
       "link": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o",
       "source": "BBC News",
       "publishedAt": "2026-11-29T20:01:22.000Z",
       "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter."
-    },
-    {
-      "id": "feed-pg63tz",
-      "title": "Runners pay tribute to Olympian Ciara Mageean with coastal run",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyl9yp23jlo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-29T17:15:55.000Z",
-      "summary": "Two-time Olympic runner Ciara Mageean died at the age of 34 earlier this month."
     },
     {
       "id": "feed-1av2bw7",
@@ -72,22 +120,6 @@
       "summary": "It said the incorrect cause of death was recorded for a patient who died during surgery."
     },
     {
-      "id": "feed-gj1tno",
-      "title": "Police at Man Utd training ground over fan protest",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-29T14:59:24.000Z",
-      "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully."
-    },
-    {
-      "id": "feed-n8eiht",
-      "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o",
-      "source": "BBC News",
-      "publishedAt": "2026-11-29T13:38:36.000Z",
-      "summary": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects."
-    },
-    {
       "id": "feed-1d9lqt9",
       "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
       "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o",
@@ -96,60 +128,28 @@
       "summary": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary."
     },
     {
-      "id": "feed-196fnei",
-      "title": "Animal lovers condemn columnist's 'cruel' remarks about ill station cat",
-      "link": "https://www.bbc.co.uk/news/articles/c6z74rddgywno",
-      "source": "BBC News",
-      "publishedAt": "2026-11-29T12:32:50.000Z",
-      "summary": "An MP has denounced a journalist's suggestion George the Stourbridge Station cat should be drowned."
-    },
-    {
-      "id": "feed-ivgyu7",
-      "title": "November to end with heavy rain but drought continues into winter for many",
-      "link": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-29T11:14:57.000Z",
-      "summary": "The Met Office has issued yellow weather warnings for some western parts of the country into the new week."
-    },
-    {
-      "id": "feed-9awryv",
-      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-29T09:34:00.000Z",
-      "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be."
-    },
-    {
-      "id": "feed-1b9lcl2",
-      "title": "Lego octopus believed to be from cargo spill 29 years ago found on beach",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgr7k8e82mo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-29T07:23:28.000Z",
-      "summary": "Adam Bailey finds a \"rare\" Lego octopus from a cargo spill that happened in 1997."
-    },
-    {
-      "id": "feed-oi9bz0",
-      "title": "More than 150,000 civil servants still chasing pensions a year after admin switch",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyj6ljk4y2o",
-      "source": "BBC News",
-      "publishedAt": "2026-11-29T07:16:34.000Z",
-      "summary": "Adele Dolby, from Bradford, is among thousands still waiting to receive their civil service pension."
-    },
-    {
-      "id": "feed-12bjrft",
-      "title": "Glampsite owner who tried to block neighbours from using driveway loses appeal",
-      "link": "https://www.bbc.co.uk/news/articles/cmd61nzx88zeo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-29T07:12:38.000Z",
-      "summary": "The argument over a shared driveway racked up £135,000 in legal bills."
-    },
-    {
       "id": "feed-npn48w",
       "title": "The backlash over 'fake' assistance dogs",
       "link": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o",
       "source": "BBC News",
       "publishedAt": "2026-11-29T00:42:38.000Z",
       "summary": "More people are using medical assistance dogs - but it's creating tensions"
+    },
+    {
+      "id": "feed-10ypcv2",
+      "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+      "link": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o",
+      "source": "BBC News",
+      "publishedAt": "2026-11-29T00:06:11.000Z",
+      "summary": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex."
+    },
+    {
+      "id": "feed-1u0w7ao",
+      "title": "Newscast",
+      "link": "https://www.bbc.co.uk/sounds/play/p0ppgzkm",
+      "source": "BBC News",
+      "publishedAt": "2026-11-28T15:07:00.000Z",
+      "summary": "Pensions and benefits services still down after ‘cyber incident’ at the DWP"
     }
   ]
 }
