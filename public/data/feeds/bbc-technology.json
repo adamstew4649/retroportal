@@ -1,12 +1,60 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T11:18:55.262Z",
+  "updatedAt": "2026-12-02T09:12:30.262Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
     "link": "https://www.bbc.co.uk/news/technology"
   },
   "articles": [
+    {
+      "id": "feed-1p0xfit",
+      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-02T07:15:18.000Z",
+      "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude."
+    },
+    {
+      "id": "feed-12oeawt",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+      "source": "BBC News",
+      "publishedAt": "2026-12-02T04:45:43.000Z",
+      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company."
+    },
+    {
+      "id": "feed-1e01px0",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-02T04:40:45.000Z",
+      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
+    },
+    {
+      "id": "feed-af3v7f",
+      "title": "Could hackers take control of your car?",
+      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-02T00:49:42.000Z",
+      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers."
+    },
+    {
+      "id": "feed-14ilmqe",
+      "title": "Tech Life",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy",
+      "source": "BBC News",
+      "publishedAt": "2026-12-01T20:30:00.000Z",
+      "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity."
+    },
+    {
+      "id": "feed-5g68p9",
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-01T19:35:47.000Z",
+      "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions."
+    },
     {
       "id": "feed-yov1mh",
       "title": "How Nvidia became a money-making machine worth trillions",
@@ -80,46 +128,6 @@
       "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?"
     },
     {
-      "id": "feed-dxawfj",
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-26T23:08:12.000Z",
-      "summary": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO."
-    },
-    {
-      "id": "feed-13tzxch",
-      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-26T09:27:44.000Z",
-      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power."
-    },
-    {
-      "id": "feed-xfonnt",
-      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-      "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-25T10:52:09.000Z",
-      "summary": "The verdict follows a months-long trial in New York."
-    },
-    {
-      "id": "feed-1jp4ns2",
-      "title": "EA adds AI-generated John Motson to FC 27 video game",
-      "link": "https://www.bbc.co.uk/news/articles/c65y10j841jpo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-25T10:11:34.000Z",
-      "summary": "The AI-generated Motson will appear in the game on 26 November, with the consent of his son and wife."
-    },
-    {
-      "id": "feed-1flzvcn",
-      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-25T10:03:12.000Z",
-      "summary": "The BBC's technology and AI editor on how Nvidia's boss made himself impossible to fire."
-    },
-    {
       "id": "feed-1pmgmrd",
       "title": "Tech Life",
       "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyx",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-11-17T20:30:00.000Z",
       "summary": "Video gaming is huge - it's more lucrative than the movies and music combined."
-    },
-    {
-      "id": "feed-1ivtu9n",
-      "title": "Tech Now",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0034hf1",
-      "source": "BBC News",
-      "publishedAt": "2026-11-14T01:00:00.000Z",
-      "summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides."
     }
   ]
 }
