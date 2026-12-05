@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T23:23:24.372Z",
+  "updatedAt": "2026-12-05T04:33:18.465Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
@@ -8,20 +8,36 @@
   },
   "articles": [
     {
+      "id": "feed-8ghmh3",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+      "source": "BBC News",
+      "publishedAt": "2026-12-05T02:34:15.000Z",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+    },
+    {
+      "id": "feed-otb6tn",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-05T02:08:26.000Z",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+    },
+    {
+      "id": "feed-1nsrlwm",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-05T01:32:28.000Z",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
+    },
+    {
       "id": "feed-1jpdsk0",
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
       "source": "BBC News",
       "publishedAt": "2026-12-04T21:14:42.000Z",
       "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
-    },
-    {
-      "id": "feed-8ghmh3",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T21:13:36.000Z",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
     },
     {
       "id": "feed-kzszag",
@@ -134,22 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-04T06:26:00.000Z",
       "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country."
-    },
-    {
-      "id": "feed-1xz7c9p",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T01:51:56.000Z",
-      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
-    },
-    {
-      "id": "feed-1spwjmy",
-      "title": "Why people see totally different social media comments",
-      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T00:14:54.000Z",
-      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?"
     }
   ]
 }

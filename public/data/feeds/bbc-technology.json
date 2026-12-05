@@ -1,12 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T23:23:24.372Z",
+  "updatedAt": "2026-12-05T04:33:18.465Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
     "link": "https://www.bbc.co.uk/news/technology"
   },
   "articles": [
+    {
+      "id": "feed-otb6tn",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-05T02:08:26.000Z",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+    },
+    {
+      "id": "feed-12hkmu",
+      "title": "Tech Now",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw",
+      "source": "BBC News",
+      "publishedAt": "2026-12-05T01:00:00.000Z",
+      "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts."
+    },
     {
       "id": "feed-1jpdsk0",
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
@@ -54,14 +70,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-04T00:14:54.000Z",
       "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?"
-    },
-    {
-      "id": "feed-otb6tn",
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-03T22:51:27.000Z",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
     },
     {
       "id": "feed-nw3zaz",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-11-21T01:00:00.000Z",
       "summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race."
-    },
-    {
-      "id": "feed-jzrnn4",
-      "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyw",
-      "source": "BBC News",
-      "publishedAt": "2026-11-17T20:30:00.000Z",
-      "summary": "Video gaming is huge - it's more lucrative than the movies and music combined."
     }
   ]
 }
