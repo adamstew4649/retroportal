@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T13:54:23.700Z",
+  "updatedAt": "2026-12-05T21:37:46.155Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -8,36 +8,68 @@
   },
   "articles": [
     {
+      "id": "feed-em4fsg",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-05T21:02:42.000Z",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+    },
+    {
+      "id": "feed-y6vujt",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-05T20:46:13.000Z",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+    },
+    {
+      "id": "feed-1s6zr31",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-05T20:30:55.000Z",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
+    },
+    {
+      "id": "feed-1dgxbhu",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+      "source": "BBC News",
+      "publishedAt": "2026-12-05T20:16:36.000Z",
+      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
+    },
+    {
       "id": "feed-q8wa9j",
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
       "source": "BBC News",
-      "publishedAt": "2026-12-05T12:28:39.000Z",
+      "publishedAt": "2026-12-05T19:04:15.000Z",
       "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
     },
     {
-      "id": "feed-fcrapb",
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+      "id": "feed-14z9d66",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
       "source": "BBC News",
-      "publishedAt": "2026-12-05T12:07:15.000Z",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday."
+      "publishedAt": "2026-12-05T18:55:01.000Z",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
     },
     {
-      "id": "feed-ylplrx",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+      "id": "feed-41qyyg",
+      "title": "Trump renames California forest after film star John Wayne",
+      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
       "source": "BBC News",
-      "publishedAt": "2026-12-05T11:46:11.000Z",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
+      "publishedAt": "2026-12-05T16:59:38.000Z",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
     },
     {
-      "id": "feed-15y2zh",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+      "id": "feed-pb0l9n",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
       "source": "BBC News",
-      "publishedAt": "2026-12-05T10:59:40.000Z",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+      "publishedAt": "2026-12-05T15:55:50.000Z",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
     },
     {
       "id": "feed-l8dhkh",
@@ -53,7 +85,7 @@
       "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
       "source": "BBC News",
       "publishedAt": "2026-12-05T08:54:40.000Z",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
+      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945."
     },
     {
       "id": "feed-13jcmhn",
@@ -96,22 +128,6 @@
       "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
     },
     {
-      "id": "feed-8ghmh3",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-      "source": "BBC News",
-      "publishedAt": "2026-12-05T02:34:15.000Z",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
-    },
-    {
-      "id": "feed-otb6tn",
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-05T02:08:26.000Z",
-      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
-    },
-    {
       "id": "feed-u4y9fi",
       "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
       "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo",
@@ -128,28 +144,12 @@
       "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
     },
     {
-      "id": "feed-6bjl7r",
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do",
-      "source": "BBC News",
-      "publishedAt": "2026-12-05T01:32:05.000Z",
-      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
-    },
-    {
       "id": "feed-zoa915",
       "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
       "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo",
       "source": "BBC News",
       "publishedAt": "2026-12-05T00:11:33.000Z",
       "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life."
-    },
-    {
-      "id": "feed-iybrzz",
-      "title": "Why are Cubans scavenging for goods on a beach?",
-      "link": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T23:00:13.000Z",
-      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding."
     }
   ]
 }
