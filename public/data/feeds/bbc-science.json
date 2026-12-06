@@ -1,12 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:37:46.156Z",
+  "updatedAt": "2026-12-06T02:50:59.475Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
     "link": "https://www.bbc.co.uk/news/science_and_environment"
   },
   "articles": [
+    {
+      "id": "feed-1pubnic",
+      "title": "Five celestial events to look out for this winter",
+      "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-06T00:49:54.000Z",
+      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter."
+    },
+    {
+      "id": "feed-w047ok",
+      "title": "Meet the goats soft-launching Scottish-grown cashmere",
+      "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-05T22:37:56.000Z",
+      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life."
+    },
     {
       "id": "feed-di28c4",
       "title": "Wildlife charity launches winter bird appeal",
@@ -134,22 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-04T00:56:00.000Z",
       "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains"
-    },
-    {
-      "id": "feed-1e4har0",
-      "title": "How raising cows taught city kids about their food",
-      "link": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T00:00:08.000Z",
-      "summary": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers."
-    },
-    {
-      "id": "feed-19gzs55",
-      "title": "BBC Inside Science",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct978p",
-      "source": "BBC News",
-      "publishedAt": "2026-12-03T21:00:00.000Z",
-      "summary": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made."
     }
   ]
 }
