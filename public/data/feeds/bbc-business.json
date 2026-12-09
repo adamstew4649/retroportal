@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T05:19:39.664Z",
+  "updatedAt": "2026-12-09T19:11:38.336Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
@@ -8,36 +8,132 @@
   },
   "articles": [
     {
+      "id": "feed-1mmra9o",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T19:05:08.000Z",
+      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
+    },
+    {
+      "id": "feed-ttcpxp",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T17:56:54.000Z",
+      "summary": "Other personal information including names and dates of birth have been compromised in the incident."
+    },
+    {
+      "id": "feed-19hstrj",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T17:45:48.000Z",
+      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so."
+    },
+    {
+      "id": "feed-1vhmzbs",
+      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T16:08:33.000Z",
+      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans"
+    },
+    {
+      "id": "feed-vyz5ra",
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T16:08:16.000Z",
+      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
+    },
+    {
+      "id": "feed-tq82io",
+      "title": "Third of adults struggle financially, survey says",
+      "link": "https://www.bbc.co.uk/news/articles/c6x291k9198go",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T15:52:06.000Z",
+      "summary": "A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%)."
+    },
+    {
+      "id": "feed-1eh1ep3",
+      "title": "Living wage campaign sets higher rate for 2027",
+      "link": "https://www.bbc.co.uk/news/articles/ck79248w3077o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T15:40:05.000Z",
+      "summary": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs."
+    },
+    {
+      "id": "feed-6doizr",
+      "title": "How could you get a £10 Christmas bonus?",
+      "link": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T14:56:28.000Z",
+      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas"
+    },
+    {
+      "id": "feed-6doizr",
+      "title": "How could you get a £10 Christmas bonus?",
+      "link": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T14:56:28.000Z",
+      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas"
+    },
+    {
+      "id": "feed-qiml85",
+      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+      "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T14:44:10.000Z",
+      "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate."
+    },
+    {
+      "id": "feed-rt6w3l",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T13:08:04.000Z",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
+    },
+    {
+      "id": "feed-eem8zp",
+      "title": "L&G confirms it will lose more than 300 staff",
+      "link": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T11:17:27.000Z",
+      "summary": "The latest announcement is part of the company's job cuts plan unveiled in September."
+    },
+    {
       "id": "feed-1mcg53w",
       "title": "Ferrari boss says controversial EV was launched in wrong colour",
       "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
       "source": "BBC News",
-      "publishedAt": "2026-12-09T04:23:48.000Z",
+      "publishedAt": "2026-12-09T09:57:07.000Z",
       "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May."
     },
     {
-      "id": "feed-icdw5u",
-      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+      "id": "feed-1rmet5l",
+      "title": "'Oil costs are so high I boil a kettle to wash up'",
+      "link": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo",
       "source": "BBC News",
-      "publishedAt": "2026-12-09T01:52:49.000Z",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
+      "publishedAt": "2026-12-09T06:38:04.000Z",
+      "summary": "With oil prices high, resident and businesses are having to find new ways to save money."
     },
     {
-      "id": "feed-w206or",
-      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+      "id": "feed-i20u8e",
+      "title": "Could climate change push up sugar prices?",
+      "link": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T06:25:53.000Z",
+      "summary": "Slough sugar factory warns climate change could drive up prices."
+    },
+    {
+      "id": "feed-1mmh2ke",
+      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
       "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo",
       "source": "BBC News",
       "publishedAt": "2026-12-09T00:00:11.000Z",
-      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas."
-    },
-    {
-      "id": "feed-w206or",
-      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-09T00:00:11.000Z",
-      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas."
+      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas."
     },
     {
       "id": "feed-19bhogf",
@@ -54,102 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-08T18:58:15.000Z",
       "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
-    },
-    {
-      "id": "feed-19fi7jg",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T17:47:05.000Z",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
-    },
-    {
-      "id": "feed-txlycu",
-      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-      "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T15:47:05.000Z",
-      "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year."
-    },
-    {
-      "id": "feed-47e665",
-      "title": "'Don't go without', says council in festive food offer",
-      "link": "https://www.bbc.co.uk/news/articles/cmx27142y534o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T13:56:50.000Z",
-      "summary": "Hot meals and free hampers are among the support on offer in Wolverhampton."
-    },
-    {
-      "id": "feed-bxj8ig",
-      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T13:37:16.000Z",
-      "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries."
-    },
-    {
-      "id": "feed-bxj8ig",
-      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T13:37:16.000Z",
-      "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries."
-    },
-    {
-      "id": "feed-nuxp0t",
-      "title": "Trump given NBA championship ring",
-      "link": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T12:59:47.000Z",
-      "summary": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring."
-    },
-    {
-      "id": "feed-zspy6s",
-      "title": "Tories pledge to scrap stamp duty on shares for most companies",
-      "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T12:40:14.000Z",
-      "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies."
-    },
-    {
-      "id": "feed-9dspz0",
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T11:35:44.000Z",
-      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says."
-    },
-    {
-      "id": "feed-ynxhpo",
-      "title": "India to release bulk whisky held in trade tariff row",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T11:13:22.000Z",
-      "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky."
-    },
-    {
-      "id": "feed-76i3t3",
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T10:17:17.000Z",
-      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
-    },
-    {
-      "id": "feed-8j3ct8",
-      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-      "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T08:53:27.000Z",
-      "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions."
-    },
-    {
-      "id": "feed-cpm5lf",
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
-      "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T02:05:35.000Z",
-      "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges."
     }
   ]
 }
