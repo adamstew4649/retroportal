@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T17:16:59.538Z",
+  "updatedAt": "2026-12-12T08:53:06.818Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
@@ -8,11 +8,35 @@
   },
   "articles": [
     {
+      "id": "feed-18pq7e9",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-12T07:37:42.000Z",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+    },
+    {
+      "id": "feed-14pn620",
+      "title": "Tech Now",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5",
+      "source": "BBC News",
+      "publishedAt": "2026-12-12T01:00:00.000Z",
+      "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders."
+    },
+    {
+      "id": "feed-392c0y",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-11T21:49:15.000Z",
+      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+    },
+    {
       "id": "feed-wxwpuc",
       "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
       "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
       "source": "BBC News",
-      "publishedAt": "2026-12-11T16:28:31.000Z",
+      "publishedAt": "2026-12-11T20:56:01.000Z",
       "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
     },
     {
@@ -96,22 +120,6 @@
       "summary": "The airport is now warning passengers to be on alert for scam calls or emails."
     },
     {
-      "id": "feed-1ic8ytc",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-      "source": "BBC News",
-      "publishedAt": "2026-12-10T10:10:25.000Z",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations."
-    },
-    {
-      "id": "feed-1tg1d7x",
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-10T08:18:07.000Z",
-      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May."
-    },
-    {
       "id": "feed-1fwatw7",
       "title": "Tech Life",
       "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-11-28T01:00:00.000Z",
       "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently."
-    },
-    {
-      "id": "feed-1pmgmrd",
-      "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyx",
-      "source": "BBC News",
-      "publishedAt": "2026-11-24T21:00:00.000Z",
-      "summary": "Experts from around the world plot the progress of AI development every five years."
     }
   ]
 }
