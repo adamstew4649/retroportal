@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:53:06.818Z",
+  "updatedAt": "2026-12-13T00:41:53.367Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
     "link": "https://www.bbc.co.uk/news/science_and_environment"
   },
   "articles": [
+    {
+      "id": "feed-vaxcf8",
+      "title": "Investigation after hundreds of fish found dead",
+      "link": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro",
+      "source": "BBC News",
+      "publishedAt": "2026-12-12T15:02:22.000Z",
+      "summary": "The Environment Agency says there has been recent third party repair work to the watercourse."
+    },
     {
       "id": "feed-qkuk7u",
       "title": "Rare bats get £260,000 home renovation to protect species",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-09T16:15:16.000Z",
       "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans."
-    },
-    {
-      "id": "feed-42uepk",
-      "title": "Tiny footprints lead to new nests of the elusive dormouse",
-      "link": "https://www.bbc.co.uk/news/articles/cmz742w13v29o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-09T11:25:28.000Z",
-      "summary": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature."
     }
   ]
 }
