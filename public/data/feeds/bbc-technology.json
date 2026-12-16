@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T07:33:08.187Z",
+  "updatedAt": "2026-12-16T18:29:38.219Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
@@ -8,20 +8,44 @@
   },
   "articles": [
     {
+      "id": "feed-11ayjdo",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-16T18:25:15.000Z",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+    },
+    {
+      "id": "feed-1wpykc6",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-16T14:30:12.000Z",
+      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
+    },
+    {
+      "id": "feed-h6ng7j",
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-16T13:31:55.000Z",
+      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds."
+    },
+    {
+      "id": "feed-19ft02l",
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-16T07:42:40.000Z",
+      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks."
+    },
+    {
       "id": "feed-1elaiv7",
       "title": "'Deepfake' among 100 new AI terms developed for BSL users",
       "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
       "source": "BBC News",
       "publishedAt": "2026-12-16T06:21:05.000Z",
       "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
-    },
-    {
-      "id": "feed-6uzkdd",
-      "title": "The key questions Lutnick could face over Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T05:55:59.000Z",
-      "summary": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China."
     },
     {
       "id": "feed-tt8rpb",
@@ -94,30 +118,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-14T12:53:07.000Z",
       "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
-    },
-    {
-      "id": "feed-lhxxhs",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-14T04:45:19.000Z",
-      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
-    },
-    {
-      "id": "feed-bhnrmn",
-      "title": "Should India's bank customers be worried about their money?",
-      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-13T23:34:11.000Z",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards."
-    },
-    {
-      "id": "feed-18pq7e9",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-12T11:14:55.000Z",
-      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
     },
     {
       "id": "feed-14pn620",
