@@ -1,12 +1,52 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T15:50:25.726Z",
+  "updatedAt": "2026-12-16T07:33:08.187Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
     "link": "https://www.bbc.co.uk/news/technology"
   },
   "articles": [
+    {
+      "id": "feed-1elaiv7",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-16T06:21:05.000Z",
+      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
+    },
+    {
+      "id": "feed-6uzkdd",
+      "title": "The key questions Lutnick could face over Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-16T05:55:59.000Z",
+      "summary": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China."
+    },
+    {
+      "id": "feed-tt8rpb",
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-15T23:08:57.000Z",
+      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go."
+    },
+    {
+      "id": "feed-i6plba",
+      "title": "Tech Life",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0",
+      "source": "BBC News",
+      "publishedAt": "2026-12-15T21:00:00.000Z",
+      "summary": "A music streaming platform is banning fully AI-generated content."
+    },
+    {
+      "id": "feed-5b414x",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-15T18:02:43.000Z",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+    },
     {
       "id": "feed-1qcxloa",
       "title": "Tesla's self-driving system approved for whole of EU",
@@ -88,38 +128,6 @@
       "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders."
     },
     {
-      "id": "feed-392c0y",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-11T21:49:15.000Z",
-      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
-    },
-    {
-      "id": "feed-wxwpuc",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-11T20:56:01.000Z",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
-    },
-    {
-      "id": "feed-8z5fxl",
-      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-11T16:21:44.000Z",
-      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game."
-    },
-    {
-      "id": "feed-10f3tw0",
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-11T16:02:35.000Z",
-      "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT."
-    },
-    {
       "id": "feed-1fwatw7",
       "title": "Tech Life",
       "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-01T20:30:00.000Z",
       "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity."
-    },
-    {
-      "id": "feed-13siibs",
-      "title": "Tech Now",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd",
-      "source": "BBC News",
-      "publishedAt": "2026-11-28T01:00:00.000Z",
-      "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently."
     }
   ]
 }
