@@ -1,12 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:44:33.208Z",
+  "updatedAt": "2026-12-17T22:36:35.324Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
     "link": "https://www.bbc.co.uk/news/business"
   },
   "articles": [
+    {
+      "id": "feed-1nctm6t",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T21:20:29.000Z",
+      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+    },
+    {
+      "id": "feed-oc2wls",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T20:47:12.000Z",
+      "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
+    },
     {
       "id": "feed-ists7e",
       "title": "Christmas joy for Poundland workers after jobs are saved",
@@ -134,22 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-17T03:28:01.000Z",
       "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
-    },
-    {
-      "id": "feed-1wpykc6",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T02:23:09.000Z",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
-    },
-    {
-      "id": "feed-11ayjdo",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T01:19:32.000Z",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
     }
   ]
 }
