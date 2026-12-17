@@ -1,12 +1,52 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T00:29:57.011Z",
+  "updatedAt": "2026-12-17T06:23:35.840Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
     "link": "https://www.bbc.co.uk/news/business"
   },
   "articles": [
+    {
+      "id": "feed-1l4t7ez",
+      "title": "Rising food prices deepen pressure on families",
+      "link": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T06:15:52.000Z",
+      "summary": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves."
+    },
+    {
+      "id": "feed-27nk0z",
+      "title": "'The moment I realised I couldn't feed my family'",
+      "link": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T06:09:28.000Z",
+      "summary": "Anti-poverty campaigners say food insecurity rates remain higher than pre-Covid 19 pandemic levels."
+    },
+    {
+      "id": "feed-1g3ef33",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T03:28:01.000Z",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
+    },
+    {
+      "id": "feed-1wpykc6",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T02:23:09.000Z",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
+    },
+    {
+      "id": "feed-11ayjdo",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T01:19:32.000Z",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+    },
     {
       "id": "feed-122quih",
       "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
@@ -64,28 +104,12 @@
       "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November."
     },
     {
-      "id": "feed-11ayjdo",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T19:05:16.000Z",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
-    },
-    {
       "id": "feed-kow8cr",
       "title": "Two arrested in fraud investigation at Evri",
       "link": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo",
       "source": "BBC News",
       "publishedAt": "2026-12-16T16:53:13.000Z",
       "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised."
-    },
-    {
-      "id": "feed-1wpykc6",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T14:30:12.000Z",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
     },
     {
       "id": "feed-1z0sbnn",
@@ -126,30 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-16T12:28:25.000Z",
       "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices."
-    },
-    {
-      "id": "feed-1fyzxm0",
-      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-      "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T12:01:59.000Z",
-      "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems."
-    },
-    {
-      "id": "feed-1sb420c",
-      "title": "Is Christmas more expensive this year?",
-      "link": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T11:50:47.000Z",
-      "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said."
-    },
-    {
-      "id": "feed-9qtnjm",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T09:11:30.000Z",
-      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
     }
   ]
 }
