@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:05:53.732Z",
+  "updatedAt": "2026-12-18T22:56:12.164Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
     "link": "https://www.bbc.co.uk/news/business"
   },
   "articles": [
+    {
+      "id": "feed-1rse0d3",
+      "title": "Gas bills to rise by £237 a year from January",
+      "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do",
+      "source": "BBC News",
+      "publishedAt": "2026-12-18T21:26:25.000Z",
+      "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year."
+    },
     {
       "id": "feed-199mwfp",
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-17T17:26:57.000Z",
       "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK."
-    },
-    {
-      "id": "feed-10rktnz",
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T16:30:26.000Z",
-      "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs."
     }
   ]
 }
