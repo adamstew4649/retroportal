@@ -1,12 +1,36 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T07:26:48.670Z",
+  "updatedAt": "2026-12-18T14:11:24.867Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
     "link": "https://www.bbc.co.uk/news/science_and_environment"
   },
   "articles": [
+    {
+      "id": "feed-iklyfs",
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "link": "https://www.bbc.co.uk/news/articles/ck053336011zo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-18T12:34:50.000Z",
+      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days."
+    },
+    {
+      "id": "feed-p6cjtu",
+      "title": "Volunteer 'goat checkers' wanted in city park",
+      "link": "https://www.bbc.co.uk/news/articles/cje399959w01o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-18T11:27:07.000Z",
+      "summary": "The volunteers will monitor 10 goats that are being released to manage a park landscape."
+    },
+    {
+      "id": "feed-f7v1og",
+      "title": "Ursid meteor shower to light up the night sky this week",
+      "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro",
+      "source": "BBC News",
+      "publishedAt": "2026-12-18T11:23:49.000Z",
+      "summary": "How, when and where can I best view the Ursid meteor shower?"
+    },
     {
       "id": "feed-1dyrsub",
       "title": "Heath's restoration to 'cut fire and flood risk'",
@@ -126,30 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-16T16:10:04.000Z",
       "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions."
-    },
-    {
-      "id": "feed-1elaiv7",
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T06:21:05.000Z",
-      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
-    },
-    {
-      "id": "feed-muueip",
-      "title": "Europe votes to develop independent astronaut programme",
-      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
-      "source": "BBC News",
-      "publishedAt": "2026-12-15T16:49:01.000Z",
-      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX."
-    },
-    {
-      "id": "feed-muueip",
-      "title": "Europe votes to develop independent astronaut programme",
-      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
-      "source": "BBC News",
-      "publishedAt": "2026-12-15T16:49:01.000Z",
-      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX."
     }
   ]
 }
