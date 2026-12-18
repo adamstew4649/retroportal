@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T22:36:35.324Z",
+  "updatedAt": "2026-12-18T01:50:53.789Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
@@ -8,12 +8,28 @@
   },
   "articles": [
     {
+      "id": "feed-1ucetb6",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-18T00:02:50.000Z",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?"
+    },
+    {
+      "id": "feed-jh4oc4",
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-18T00:01:55.000Z",
+      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science."
+    },
+    {
       "id": "feed-1nctm6t",
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
       "source": "BBC News",
-      "publishedAt": "2026-12-17T21:20:29.000Z",
-      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+      "publishedAt": "2026-12-17T23:22:33.000Z",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
     },
     {
       "id": "feed-oc2wls",
@@ -30,6 +46,14 @@
       "source": "BBC News",
       "publishedAt": "2026-12-17T18:35:47.000Z",
       "summary": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved."
+    },
+    {
+      "id": "feed-1quy11d",
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T17:26:57.000Z",
+      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK."
     },
     {
       "id": "feed-10rktnz",
@@ -126,30 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-17T07:10:05.000Z",
       "summary": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\"."
-    },
-    {
-      "id": "feed-li0cd2",
-      "title": "'Life saver' soft play centres close as costs rise",
-      "link": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T06:31:34.000Z",
-      "summary": "The two centres in Taunton and Cheddar are facing \"really high\" bills, say their owners."
-    },
-    {
-      "id": "feed-152kmj4",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T06:22:05.000Z",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars."
-    },
-    {
-      "id": "feed-1g3ef33",
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T03:28:01.000Z",
-      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
     }
   ]
 }
