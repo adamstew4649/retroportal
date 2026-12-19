@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T22:56:12.163Z",
+  "updatedAt": "2026-12-19T01:48:02.061Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
     "link": "https://www.bbc.co.uk/news/technology"
   },
   "articles": [
+    {
+      "id": "feed-12uvei7",
+      "title": "Tech Now",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5",
+      "source": "BBC News",
+      "publishedAt": "2026-12-19T01:00:00.000Z",
+      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon."
+    },
     {
       "id": "feed-v6hlji",
       "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-05T01:00:17.000Z",
       "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts."
-    },
-    {
-      "id": "feed-14ilmqe",
-      "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy",
-      "source": "BBC News",
-      "publishedAt": "2026-12-01T20:30:00.000Z",
-      "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity."
     }
   ]
 }
