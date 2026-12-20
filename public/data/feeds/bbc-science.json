@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T14:56:15.865Z",
+  "updatedAt": "2026-12-20T18:58:19.079Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
     "link": "https://www.bbc.co.uk/news/science_and_environment"
   },
   "articles": [
+    {
+      "id": "feed-nr2gai",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-20T18:20:30.000Z",
+      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US."
+    },
     {
       "id": "feed-hbag1w",
       "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-17T07:12:25.000Z",
       "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years."
-    },
-    {
-      "id": "feed-1swyie0",
-      "title": "2026 expected to be UK's warmest year on record, Met Office says",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T00:51:09.000Z",
-      "summary": "This year is expected to beat the record average annual temperature for the second year in a row."
     }
   ]
 }
