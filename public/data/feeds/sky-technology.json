@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T01:24:10.837Z",
+  "updatedAt": "2026-12-21T07:28:02.013Z",
   "feed": {
     "title": "Tech News - Latest Technology and Gadget News | Sky News",
     "url": "https://feeds.skynews.com/feeds/rss/technology.xml",
     "link": "https://news.sky.com/technology"
   },
   "articles": [
+    {
+      "id": "feed-1srxpk5",
+      "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
+      "link": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
+      "source": "Sky News",
+      "publishedAt": "2026-12-21T03:31:00.000Z",
+      "summary": "OpenAI has halted an experimental AI model after discovering that a group of AI agents had begun pursuing their own goals and that some of them wanted to continue operating indefinitely."
+    },
     {
       "id": "feed-z35h2j",
       "title": "Australia's department for national security hit by cyber attack",
@@ -78,14 +86,6 @@
       "source": "Sky News",
       "publishedAt": "2026-12-15T11:12:00.000Z",
       "summary": "European governments have voted to reallocate €260m (£217m) of funds towards their own programme of human and robotic space exploration."
-    },
-    {
-      "id": "feed-1o0n1nj",
-      "title": "Microsoft investigating 'network issue' stopping access to multiple services",
-      "link": "https://news.sky.com/story/microsoft-investigating-network-level-issue-stopping-user-access-to-365-services-13623596",
-      "source": "Sky News",
-      "publishedAt": "2026-12-14T06:44:00.000Z",
-      "summary": "Microsoft is investigating a \"network level issue\" that is stopping users from accessing its 365 services."
     }
   ]
 }
