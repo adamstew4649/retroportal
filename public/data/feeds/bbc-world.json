@@ -1,12 +1,84 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T17:01:32.773Z",
+  "updatedAt": "2026-12-21T23:42:19.565Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
     "link": "https://www.bbc.co.uk/news/world"
   },
   "articles": [
+    {
+      "id": "feed-k3qo3b",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T23:06:49.000Z",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
+    },
+    {
+      "id": "feed-1s4oint",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T23:02:47.000Z",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks."
+    },
+    {
+      "id": "feed-1iojh9d",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T22:52:24.000Z",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+    },
+    {
+      "id": "feed-poxc06",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T22:46:57.000Z",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+    },
+    {
+      "id": "feed-93554u",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T22:44:35.000Z",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
+    },
+    {
+      "id": "feed-1sjbxcj",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T19:12:03.000Z",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+    },
+    {
+      "id": "feed-j4kqer",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T18:58:37.000Z",
+      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
+    },
+    {
+      "id": "feed-6uaktl",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T18:35:49.000Z",
+      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
+    },
+    {
+      "id": "feed-1wgjnv8",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
+      "source": "BBC News",
+      "publishedAt": "2026-12-21T17:59:27.000Z",
+      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
+    },
     {
       "id": "feed-1uttfau",
       "title": "Greenland's PM says plan made in case he was seized by US",
@@ -16,36 +88,12 @@
       "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation."
     },
     {
-      "id": "feed-1sjbxcj",
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T16:45:04.000Z",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
-    },
-    {
-      "id": "feed-dvmvdi",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T15:54:41.000Z",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
-    },
-    {
-      "id": "feed-1m59te4",
-      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+      "id": "feed-19sc35",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
       "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
       "source": "BBC News",
       "publishedAt": "2026-12-21T15:23:05.000Z",
       "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism."
-    },
-    {
-      "id": "feed-poxc06",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T14:53:39.000Z",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
     },
     {
       "id": "feed-17jbiiw",
@@ -102,54 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-21T10:43:28.000Z",
       "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks."
-    },
-    {
-      "id": "feed-1k3mbb6",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T09:41:29.000Z",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
-    },
-    {
-      "id": "feed-115yjc8",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T09:28:34.000Z",
-      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
-    },
-    {
-      "id": "feed-zyf1td",
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T07:25:04.000Z",
-      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014."
-    },
-    {
-      "id": "feed-uy2g7z",
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T06:24:40.000Z",
-      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border."
-    },
-    {
-      "id": "feed-j222h6",
-      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-      "link": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T06:10:07.000Z",
-      "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years."
-    },
-    {
-      "id": "feed-16souv1",
-      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T05:29:11.000Z",
-      "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi."
     }
   ]
 }
