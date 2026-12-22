@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T23:42:19.566Z",
+  "updatedAt": "2026-12-22T04:39:16.996Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
@@ -8,12 +8,28 @@
   },
   "articles": [
     {
+      "id": "feed-bvry5t",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-22T02:55:57.000Z",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
+    },
+    {
       "id": "feed-1iojh9d",
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
       "source": "BBC News",
-      "publishedAt": "2026-12-21T22:52:24.000Z",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+      "publishedAt": "2026-12-22T01:35:15.000Z",
+      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
+    },
+    {
+      "id": "feed-19o4d39",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
+      "source": "BBC News",
+      "publishedAt": "2026-12-22T00:01:13.000Z",
+      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks."
     },
     {
       "id": "feed-poxc06",
@@ -29,7 +45,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
       "source": "BBC News",
       "publishedAt": "2026-12-21T20:46:23.000Z",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix."
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
     },
     {
       "id": "feed-emqbq9",
@@ -134,22 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-19T06:39:30.000Z",
       "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?"
-    },
-    {
-      "id": "feed-199mwfp",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-18T16:25:48.000Z",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-    },
-    {
-      "id": "feed-nfbq2f",
-      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
-      "source": "BBC News",
-      "publishedAt": "2026-12-18T12:20:42.000Z",
-      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found."
     }
   ]
 }
