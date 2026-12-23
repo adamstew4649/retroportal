@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T11:01:24.119Z",
+  "updatedAt": "2026-12-23T18:00:26.585Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
     "link": "https://www.bbc.co.uk/news/technology"
   },
   "articles": [
+    {
+      "id": "feed-1hru99i",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-23T12:36:17.000Z",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
+    },
     {
       "id": "feed-12poc4l",
       "title": "Why new US chip controls will be all but impossible to enforce",
@@ -118,14 +126,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-18T16:25:48.000Z",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-    },
-    {
-      "id": "feed-10ni188",
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-18T15:20:54.000Z",
-      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
     },
     {
       "id": "feed-i6plba",

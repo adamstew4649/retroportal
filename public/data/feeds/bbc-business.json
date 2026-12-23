@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T11:01:24.120Z",
+  "updatedAt": "2026-12-23T18:00:26.585Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
@@ -8,12 +8,28 @@
   },
   "articles": [
     {
+      "id": "feed-1fgnchk",
+      "title": "Christmas hamper scheme marks 15th anniversary",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-23T17:15:48.000Z",
+      "summary": "Muslim and Christian women come together to pack and deliver Christmas hampers."
+    },
+    {
       "id": "feed-3y2tl3",
       "title": "Pet owners given more information on vet costs as reforms kick in",
       "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
       "source": "BBC News",
-      "publishedAt": "2026-12-23T10:39:00.000Z",
+      "publishedAt": "2026-12-23T15:14:00.000Z",
       "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
+    },
+    {
+      "id": "feed-1hru99i",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-23T12:36:17.000Z",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
     },
     {
       "id": "feed-12poc4l",
@@ -134,22 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-22T00:01:13.000Z",
       "summary": "Many relationships start at work, despite there being a host of emotional and professional risks."
-    },
-    {
-      "id": "feed-poxc06",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T22:46:57.000Z",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-    },
-    {
-      "id": "feed-1nuhcjh",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T20:46:23.000Z",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
     }
   ]
 }
