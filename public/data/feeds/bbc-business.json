@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T23:19:50.961Z",
+  "updatedAt": "2026-12-24T03:31:19.676Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
     "link": "https://www.bbc.co.uk/news/business"
   },
   "articles": [
+    {
+      "id": "feed-jug9k",
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-24T00:39:29.000Z",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    },
     {
       "id": "feed-1fgnchk",
       "title": "Christmas hamper scheme marks 15th anniversary",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-22T02:55:57.000Z",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
-    },
-    {
-      "id": "feed-19o4d39",
-      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
-      "source": "BBC News",
-      "publishedAt": "2026-12-22T00:01:13.000Z",
-      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks."
     }
   ]
 }
