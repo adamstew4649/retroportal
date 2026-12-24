@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T17:50:59.915Z",
+  "updatedAt": "2026-12-24T22:16:54.978Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
     "link": "https://www.bbc.co.uk/news/business"
   },
   "articles": [
+    {
+      "id": "feed-1kid0ut",
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-24T19:16:27.000Z",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking."
+    },
     {
       "id": "feed-1rdm5ny",
       "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-22T14:38:28.000Z",
       "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
-    },
-    {
-      "id": "feed-a9c2t4",
-      "title": "Roblox sued for 'empty promises' over child safety",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-22T11:56:42.000Z",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
     }
   ]
 }
