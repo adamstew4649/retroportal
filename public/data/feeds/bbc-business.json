@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T16:55:47.486Z",
+  "updatedAt": "2026-12-25T21:44:09.517Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
     "link": "https://www.bbc.co.uk/news/business"
   },
   "articles": [
+    {
+      "id": "feed-k1173q",
+      "title": "China warns of global economic chaos over US chip law",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+      "source": "BBC News",
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+    },
     {
       "id": "feed-1p2og0p",
       "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-22T15:02:11.000Z",
       "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs."
-    },
-    {
-      "id": "feed-1dxas02",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-22T14:38:28.000Z",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
     }
   ]
 }
