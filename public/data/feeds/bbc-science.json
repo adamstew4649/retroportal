@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T09:38:45.722Z",
+  "updatedAt": "2026-12-25T16:55:47.486Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
     "link": "https://www.bbc.co.uk/news/science_and_environment"
   },
   "articles": [
+    {
+      "id": "feed-15ibhjq",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+      "source": "BBC News",
+      "publishedAt": "2026-12-25T16:19:14.000Z",
+      "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far."
+    },
     {
       "id": "feed-xoheeo",
       "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
@@ -80,9 +88,9 @@
       "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says."
     },
     {
-      "id": "feed-1pbwy4w",
+      "id": "feed-s6c4re",
       "title": "BBC Inside Science",
-      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct978s",
       "source": "BBC News",
       "publishedAt": "2026-12-24T21:00:00.000Z",
       "summary": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino"
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-24T12:52:12.000Z",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
-    },
-    {
-      "id": "feed-13d8mye",
-      "title": "Christmas supermoon shines in festive skies",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do",
-      "source": "BBC News",
-      "publishedAt": "2026-12-24T11:39:33.000Z",
-      "summary": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018."
     }
   ]
 }
