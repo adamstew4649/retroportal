@@ -1,12 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:04:31.200Z",
+  "updatedAt": "2026-12-27T16:24:29.633Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
     "link": "https://www.bbc.co.uk/news/science_and_environment"
   },
   "articles": [
+    {
+      "id": "feed-1ak1mta",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T13:34:38.000Z",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+    },
+    {
+      "id": "feed-3i5k6i",
+      "title": "The sky's the limit - what can you do with a school that cost £1?",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T09:22:35.000Z",
+      "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery."
+    },
     {
       "id": "feed-c2fy3p",
       "title": "New Manx scheme could pay landowners to help nature",
@@ -134,22 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-24T20:54:43.000Z",
       "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
-    },
-    {
-      "id": "feed-18ap6ps",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-24T20:54:43.000Z",
-      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
-    },
-    {
-      "id": "feed-1aze1i4",
-      "title": "Couple told to move caravan parked outside their flood-wrecked home",
-      "link": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-24T18:33:42.000Z",
-      "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast."
     }
   ]
 }

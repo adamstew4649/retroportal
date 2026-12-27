@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:04:31.200Z",
+  "updatedAt": "2026-12-27T16:24:29.633Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
     "link": "https://www.bbc.co.uk/news/business"
   },
   "articles": [
+    {
+      "id": "feed-1o7xrrd",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T14:00:47.000Z",
+      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland."
+    },
     {
       "id": "feed-9zb6dp",
       "title": "The woman who went from bankruptcy to helping others with money woes",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-23T12:36:17.000Z",
       "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
-    },
-    {
-      "id": "feed-12poc4l",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-23T09:57:01.000Z",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
     }
   ]
 }
