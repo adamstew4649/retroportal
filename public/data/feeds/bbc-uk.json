@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:53:48.919Z",
+  "updatedAt": "2026-12-27T02:03:39.274Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
     "link": "https://www.bbc.co.uk/news/uk"
   },
   "articles": [
+    {
+      "id": "feed-12bjjoz",
+      "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+      "link": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T00:30:37.000Z",
+      "summary": "A first look at what is dominating Sunday's front page headlines."
+    },
     {
       "id": "feed-kn46tq",
       "title": "How the 'Hanging Judge' helped a pub become an Instagram hit",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-26T10:34:13.000Z",
       "summary": "More than 170 assaults resulted in injuries that required the member of staff to take at least three days off work."
-    },
-    {
-      "id": "feed-juze9z",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T09:50:53.000Z",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips."
     }
   ]
 }
