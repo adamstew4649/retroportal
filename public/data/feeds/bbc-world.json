@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T16:24:29.632Z",
+  "updatedAt": "2026-12-27T20:50:14.507Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -8,12 +8,52 @@
   },
   "articles": [
     {
+      "id": "feed-4bnrr8",
+      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T20:01:39.000Z",
+      "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured."
+    },
+    {
+      "id": "feed-n9rxtq",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T19:07:14.000Z",
+      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
+    },
+    {
       "id": "feed-3lev3o",
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
       "source": "BBC News",
-      "publishedAt": "2026-12-27T16:00:48.000Z",
+      "publishedAt": "2026-12-27T18:18:37.000Z",
       "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
+    },
+    {
+      "id": "feed-rpt1cw",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T17:51:10.000Z",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+      "id": "feed-mslj9h",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T16:40:24.000Z",
+      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut."
+    },
+    {
+      "id": "feed-1whzxb2",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T16:09:39.000Z",
+      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids."
     },
     {
       "id": "feed-1b9ang3",
@@ -30,14 +70,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-27T13:34:38.000Z",
       "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
-    },
-    {
-      "id": "feed-1uyq3bs",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-27T12:53:59.000Z",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
     },
     {
       "id": "feed-186g7kn",
@@ -112,44 +144,12 @@
       "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
     },
     {
-      "id": "feed-8dzso8",
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T20:33:37.000Z",
-      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles."
-    },
-    {
       "id": "feed-rktrrd",
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
       "source": "BBC News",
       "publishedAt": "2026-12-26T19:03:59.000Z",
       "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
-    },
-    {
-      "id": "feed-qpi254",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T17:10:46.000Z",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
-    },
-    {
-      "id": "feed-1milcx8",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T16:48:08.000Z",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
-    },
-    {
-      "id": "feed-ewn9tt",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T16:14:23.000Z",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
     }
   ]
 }
