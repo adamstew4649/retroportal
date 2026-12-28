@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T00:22:56.861Z",
+  "updatedAt": "2026-12-28T07:05:12.274Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
     "link": "https://www.bbc.co.uk/news/technology"
   },
   "articles": [
+    {
+      "id": "feed-1jbqtbo",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-28T03:37:58.000Z",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+    },
     {
       "id": "feed-1x15zoi",
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
@@ -110,14 +118,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-21T22:46:57.000Z",
       "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-    },
-    {
-      "id": "feed-1nuhcjh",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T20:46:23.000Z",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
     },
     {
       "id": "feed-12uvei7",
