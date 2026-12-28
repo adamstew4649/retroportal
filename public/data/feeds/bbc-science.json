@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:05:12.275Z",
+  "updatedAt": "2026-12-28T17:58:34.342Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
     "link": "https://www.bbc.co.uk/news/science_and_environment"
   },
   "articles": [
+    {
+      "id": "feed-1vfjzcw",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-28T14:16:14.000Z",
+      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January."
+    },
     {
       "id": "feed-l92ygn",
       "title": "US northeast braces for another powerful winter storm",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-24T22:02:12.000Z",
       "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island."
-    },
-    {
-      "id": "feed-v31k4w",
-      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
-      "link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego",
-      "source": "BBC News",
-      "publishedAt": "2026-12-24T21:34:42.000Z",
-      "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says."
     }
   ]
 }
