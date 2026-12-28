@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:50:14.507Z",
+  "updatedAt": "2026-12-28T00:22:56.861Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
     "link": "https://www.bbc.co.uk/news/business"
   },
   "articles": [
+    {
+      "id": "feed-pnf3no",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T22:57:46.000Z",
+      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
+    },
     {
       "id": "feed-1o7xrrd",
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-24T13:34:28.000Z",
       "summary": "The company says it has been unable to secure the necessary funding to take it into production."
-    },
-    {
-      "id": "feed-1l86i5g",
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-24T03:20:17.000Z",
-      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
     }
   ]
 }
