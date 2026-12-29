@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:51:39.100Z",
+  "updatedAt": "2026-12-29T22:30:33.476Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
     "link": "https://www.bbc.co.uk/news/technology"
   },
   "articles": [
+    {
+      "id": "feed-ac6krw",
+      "title": "Tech Life",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2",
+      "source": "BBC News",
+      "publishedAt": "2026-12-29T20:30:00.000Z",
+      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments."
+    },
     {
       "id": "feed-1nhdzk1",
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -142,14 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-12T01:00:00.000Z",
       "summary": "Tech Now. Adrienne Murray is in Finland to see how tech is helping reindeer herders."
-    },
-    {
-      "id": "feed-1fwatw7",
-      "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz",
-      "source": "BBC News",
-      "publishedAt": "2026-12-08T21:00:00.000Z",
-      "summary": "AI is helping to provide essential government services to the people of Ukraine."
     }
   ]
 }

@@ -1,12 +1,28 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:51:39.100Z",
+  "updatedAt": "2026-12-29T22:30:33.476Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
     "link": "https://www.bbc.co.uk/news/science_and_environment"
   },
   "articles": [
+    {
+      "id": "feed-1an83ul",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-29T22:06:58.000Z",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
+    },
+    {
+      "id": "feed-11f4xrq",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "link": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-29T18:15:14.000Z",
+      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel."
+    },
     {
       "id": "feed-7bcu1h",
       "title": "Wildlife shelter to honour farmer",
@@ -134,22 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-26T15:12:08.000Z",
       "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
-    },
-    {
-      "id": "feed-xoheeo",
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-25T09:14:22.000Z",
-      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
-    },
-    {
-      "id": "feed-xoheeo",
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-25T09:14:22.000Z",
-      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs."
     }
   ]
 }
