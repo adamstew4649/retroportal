@@ -1,12 +1,44 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:16:47.261Z",
+  "updatedAt": "2026-12-30T23:50:29.576Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
     "link": "https://www.bbc.co.uk/news/uk"
   },
   "articles": [
+    {
+      "id": "feed-15sxsqz",
+      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+      "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-30T20:19:05.000Z",
+      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
+    },
+    {
+      "id": "feed-1nn12t8",
+      "title": "'Giant of Northern Soul' Russ Winstanley dies",
+      "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-30T19:39:41.000Z",
+      "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973."
+    },
+    {
+      "id": "feed-1x34nai",
+      "title": "Fifteen taken to hospital after tower block fire",
+      "link": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-30T18:40:02.000Z",
+      "summary": "Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor."
+    },
+    {
+      "id": "feed-kxzzxd",
+      "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+      "link": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko",
+      "source": "BBC News",
+      "publishedAt": "2026-12-30T18:35:33.000Z",
+      "summary": "Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation."
+    },
     {
       "id": "feed-1fd463g",
       "title": "Former deputy head charged with drug trafficking",
@@ -22,14 +54,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-30T16:55:03.000Z",
       "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals."
-    },
-    {
-      "id": "feed-1nn12t8",
-      "title": "'Giant of Northern Soul' Russ Winstanley dies",
-      "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-30T16:27:22.000Z",
-      "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973."
     },
     {
       "id": "feed-1tg2sq1",
@@ -56,36 +80,12 @@
       "summary": "A Stourport couple welcome their second Christmas Day baby boy in consecutive years."
     },
     {
-      "id": "feed-1frsqbw",
-      "title": "Mum gives birth on Christmas Day for second year running",
-      "link": "https://www.bbc.co.uk/news/articles/ckn99v0r0z3go",
-      "source": "BBC News",
-      "publishedAt": "2026-12-30T13:32:16.000Z",
-      "summary": "A Stourport couple welcome their second Christmas Day baby boy in consecutive years."
-    },
-    {
-      "id": "feed-15sxsqz",
-      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-      "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-30T13:29:04.000Z",
-      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
-    },
-    {
       "id": "feed-uv8sv9",
       "title": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
       "link": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo",
       "source": "BBC News",
       "publishedAt": "2026-12-30T13:11:10.000Z",
       "summary": "Three commandos were on an afternoon hike on Tryfan when they heard a cry of “help”."
-    },
-    {
-      "id": "feed-sfh6qh",
-      "title": "Deportation review hearing for mum of Nowak killer",
-      "link": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko",
-      "source": "BBC News",
-      "publishedAt": "2026-12-30T12:45:14.000Z",
-      "summary": "The review hearing for the mother of Henry Nowak's killer is due next week."
     },
     {
       "id": "feed-1j0pmz9",
@@ -128,14 +128,6 @@
       "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations."
     },
     {
-      "id": "feed-7262t0",
-      "title": "Cyber attacks are a question of 'when, not if', expert warns",
-      "link": "https://www.bbc.co.uk/news/articles/crx277q3d048o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-30T06:18:55.000Z",
-      "summary": "Cyber security has become a top priority for some organisations, who have been urged to be alert to threats."
-    },
-    {
       "id": "feed-16u4yos",
       "title": "How science helps to ensure the show goes on for ballet stars",
       "link": "https://www.bbc.co.uk/news/articles/cvj6lw499p2ro",
@@ -150,6 +142,14 @@
       "source": "BBC News",
       "publishedAt": "2026-12-30T06:06:22.000Z",
       "summary": "How hot weather and drought conditions affected sugar beet production at British Sugar in Newark."
+    },
+    {
+      "id": "feed-ns61i5",
+      "title": "Doctor banned from consulting female patients without chaperone",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0k0m4g1xmo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-30T06:04:33.000Z",
+      "summary": "Dr Rashed Sleiman Bubakar worked as a speciality doctor in haematology at Dumfries and Galloway Royal Infirmary."
     }
   ]
 }

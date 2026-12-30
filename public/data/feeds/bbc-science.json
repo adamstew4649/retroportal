@@ -1,12 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:16:47.264Z",
+  "updatedAt": "2026-12-30T23:50:29.578Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
     "link": "https://www.bbc.co.uk/news/science_and_environment"
   },
   "articles": [
+    {
+      "id": "feed-xbfil7",
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-30T21:31:57.000Z",
+      "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations."
+    },
     {
       "id": "feed-1w3m6y2",
       "title": "California reels from another winter storm as New Year's parade faces uncertainty",
@@ -141,14 +149,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo",
       "source": "BBC News",
       "publishedAt": "2026-12-27T21:44:10.000Z",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
-    },
-    {
-      "id": "feed-n9rxtq",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-27T19:07:14.000Z",
       "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
     }
   ]
