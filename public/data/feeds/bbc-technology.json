@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T04:04:54.798Z",
+  "updatedAt": "2026-12-31T12:33:13.990Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
@@ -8,8 +8,16 @@
   },
   "articles": [
     {
-      "id": "feed-1oib4gu",
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "id": "feed-vxfjby",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+      "source": "BBC News",
+      "publishedAt": "2026-12-31T07:20:23.000Z",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+    },
+    {
+      "id": "feed-1q3z1gm",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
       "source": "BBC News",
       "publishedAt": "2026-12-31T01:52:39.000Z",
@@ -110,14 +118,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-23T12:36:17.000Z",
       "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
-    },
-    {
-      "id": "feed-12poc4l",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-23T09:57:01.000Z",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
     },
     {
       "id": "feed-590r0p",
