@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T08:43:35.433Z",
+  "updatedAt": "2027-01-01T16:58:43.385Z",
   "feed": {
     "title": "BBC News",
     "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -8,20 +8,52 @@
   },
   "articles": [
     {
+      "id": "feed-1mqyq5",
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+      "source": "BBC News",
+      "publishedAt": "2027-01-01T16:37:30.000Z",
+      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding."
+    },
+    {
       "id": "feed-1nxv7v6",
       "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
       "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
       "source": "BBC News",
-      "publishedAt": "2027-01-01T08:26:42.000Z",
+      "publishedAt": "2027-01-01T15:42:07.000Z",
       "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year."
     },
     {
-      "id": "feed-1l9ga84",
-      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "id": "feed-1uunpme",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+      "source": "BBC News",
+      "publishedAt": "2027-01-01T15:17:33.000Z",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+    },
+    {
+      "id": "feed-1bt5bda",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+      "source": "BBC News",
+      "publishedAt": "2027-01-01T13:10:09.000Z",
+      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked."
+    },
+    {
+      "id": "feed-gftz08",
+      "title": "Storm Eric brings snow and ice warnings for parts of UK",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+      "source": "BBC News",
+      "publishedAt": "2027-01-01T12:47:33.000Z",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption."
+    },
+    {
+      "id": "feed-1bg0sap",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
       "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
       "source": "BBC News",
-      "publishedAt": "2027-01-01T07:50:49.000Z",
-      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+      "publishedAt": "2027-01-01T11:53:42.000Z",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir."
     },
     {
       "id": "feed-jfhdb5",
@@ -48,14 +80,6 @@
       "summary": "Meteor shower lights up sky"
     },
     {
-      "id": "feed-1om7c94",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-      "source": "BBC News",
-      "publishedAt": "2027-01-01T02:52:11.000Z",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
-    },
-    {
       "id": "feed-1hx22",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
@@ -78,14 +102,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-31T19:11:20.000Z",
       "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history."
-    },
-    {
-      "id": "feed-1uunpme",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-31T17:53:40.000Z",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
     },
     {
       "id": "feed-71tet3",
@@ -134,22 +150,6 @@
       "source": "BBC News",
       "publishedAt": "2026-12-31T06:13:34.000Z",
       "summary": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026."
-    },
-    {
-      "id": "feed-1m1ts3q",
-      "title": "How heatwaves are causing mass fish deaths",
-      "link": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-31T06:10:39.000Z",
-      "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?"
-    },
-    {
-      "id": "feed-1ly1g5u",
-      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-      "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o",
-      "source": "BBC News",
-      "publishedAt": "2026-12-31T00:10:50.000Z",
-      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature."
     }
   ]
 }
